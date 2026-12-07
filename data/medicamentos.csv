@@ -1,0 +1,13 @@
+id,nombre,categoria,costo,beneficio
+101,Paracetamol 500mg Caja,Analgesico,120,75
+102,Amoxicilina 500mg Caja,Antibiotico,240,88
+103,Solucion Salina 500ml,Insumo Base,95,70
+104,Jeringas Esteriles Pack 20,Insumo Base,110,72
+105,Ceftriaxona 1g Inyectable,Inyectable,480,94
+106,Insulina Glargina Pluma,Cronico,850,98
+107,Agujas Ultra Finas Pack 50,Insumo Base,160,68
+108,Omeprazol 20mg Caja,Gastro,150,76
+109,Salbutamol Inhalador,Respiratorio,310,90
+110,Gasas Esteriles Paquete,Curacion,85,62
+111,Kit Suturas Quirurgicas,Curacion,420,85
+112,Losartan 50mg Caja,Cronico,190,82
